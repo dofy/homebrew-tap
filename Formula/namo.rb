@@ -1,28 +1,28 @@
 class Namo < Formula
   desc "Ultra-lean Rust single-binary local AI assistant runtime & Feishu/Lark daemon"
   homepage "https://github.com/dofy/namo"
-  version "2.0.4"
+  version "2.0.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dofy/namo/releases/download/v2.0.4/namo-v2.0.4-aarch64-apple-darwin.tar.gz"
-      sha256 "caf402b0d67f779997331e15e90349bbbb1d27a1b03a59a39acb64dca8c7da58"
+      url "https://github.com/dofy/namo/releases/download/v2.0.5/namo-v2.0.5-aarch64-apple-darwin.tar.gz"
+      sha256 "e1e983f6223521099fb1fbc4b5b8c4490b6f7488ea73302a63ba8cdeea2b5e73"
     end
     on_intel do
-      url "https://github.com/dofy/namo/releases/download/v2.0.4/namo-v2.0.4-x86_64-apple-darwin.tar.gz"
-      sha256 "96b5f60abc8b1d4c2c5a93562adfd50d4c13a4c5f4406626953e96260e8d22b8"
+      url "https://github.com/dofy/namo/releases/download/v2.0.5/namo-v2.0.5-x86_64-apple-darwin.tar.gz"
+      sha256 "9b5d8e86ab7834e442b956ed4c31130a4150fce3c806a14f2e10a2b859d6f586"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dofy/namo/releases/download/v2.0.4/namo-v2.0.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "368a58115d5b65853ce1d34c4c449b3c9b067875a1370ff94eafba7a95b120cd"
+      url "https://github.com/dofy/namo/releases/download/v2.0.5/namo-v2.0.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "eb7fc743c2b314c145894e24d7f99a96e963c94d1c3a736bba0ed102aa4a7326"
     end
     on_intel do
-      url "https://github.com/dofy/namo/releases/download/v2.0.4/namo-v2.0.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fccab84ddac8d8fc23f81d92453cc9989125d7ab42bb1a920b7b156ef61da88e"
+      url "https://github.com/dofy/namo/releases/download/v2.0.5/namo-v2.0.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b89569544c00bb9e23142ac6cfaee026ceda879b68796b3314e7fe2dfd8b7c88"
     end
   end
 
